@@ -1,0 +1,11 @@
+{
+  "upstream_version": "1.2.1",
+  "upstream_sha256": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+  "patched_sha256": "f3b5f61be11502cebc34b0e94e795a581e8c1583a359697ecb83525e19ce5113",
+  "source": "mods/PatchBridge.java",
+  "changes": [
+    "visible card damage, block and magic number",
+    "player stance and max orb slots"
+  ],
+  "game_mechanics_changed": false
+}

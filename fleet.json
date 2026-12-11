@@ -1,0 +1,10 @@
+{
+  "workers": {
+    "IRONCLAD": ".",
+    "THE_SILENT": "characters/silent",
+    "DEFECT": "characters/defect",
+    "WATCHER": "characters/watcher"
+  },
+  "created_at": "20261209_235104",
+  "models_shared": false
+}

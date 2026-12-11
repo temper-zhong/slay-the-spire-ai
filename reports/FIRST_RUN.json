@@ -1,0 +1,21 @@
+{
+  "project": "slay-the-spire-ai",
+  "backend": "Slay the Spire 1 + CommunicationMod",
+  "initial_training_completed": true,
+  "model": {
+    "total_updates": 2,
+    "net_arch": [
+      256,
+      256
+    ],
+    "activation": "tanh",
+    "parameters": 284295
+  },
+  "bc_demonstration_games": 2,
+  "ppo_training_games": 2,
+  "baseline_floor_one_seed": 10,
+  "trained_floor_same_seed": 22,
+  "trained_win_same_seed": false,
+  "strong_player_validated": false,
+  "note": "Small first experiment only. A larger fixed-seed evaluation and much more training remain."
+}
