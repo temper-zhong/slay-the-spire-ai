@@ -47,12 +47,30 @@ def status(root=ROOT):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('operation', choices=['start', 'status', 'stop'])
+    parser.add_argument('--backend', choices=['headless', 'live'])
     parser.add_argument('--batch-games', type=int, default=10)
     args = parser.parse_args()
     if args.batch_games < 1:
         parser.error('batch-games must be positive')
-    from supervisor import read_json, atomic_json, request_stop, start_background
+    from supervisor import read_json, request_stop, start_background
     roots = worker_roots()
+    backend = args.backend or read_json(ROOT / 'fleet.json').get('training_backend', 'live')
+    if backend == 'headless':
+        import headless
+
+        if args.operation == 'start':
+            headless.simulator()
+            for character, directory in roots.items():
+                state = headless.start_background(directory)
+                print(json.dumps({'character': character, 'backend': backend, 'pid': state['pid']}), flush=True)
+        elif args.operation == 'stop':
+            for directory in roots.values():
+                headless.request_stop(directory)
+        else:
+            states = [{'character': character, **headless.status(directory)}
+                      for character, directory in roots.items()]
+            print(json.dumps(states, ensure_ascii=False, indent=2))
+        return
     if args.operation == 'start':
         for character, directory in roots.items():
             state = start_background(args.batch_games, directory)
