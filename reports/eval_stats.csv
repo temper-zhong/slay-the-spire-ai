@@ -1,3 +1,0 @@
-timestamp,run,policy,model,seed,game,steps,total_reward,final_hp,final_max_hp,final_floor,final_act,victory,elites_fought,elites_won,bosses_fought,bosses_won,elites_fought_act1,elites_won_act1,bosses_fought_act1,bosses_won_act1,elites_fought_act2,elites_won_act2,bosses_fought_act2,bosses_won_act2,elites_fought_act3,elites_won_act3,bosses_fought_act3,bosses_won_act3
-2026-12-09T19:29:55.037991,20261209_192738_baseline,heuristic,heuristic,20000000,1,121,-12.2728,0,80,10,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2026-12-09T19:57:09.737907,20261209_195032_evaluate,model,C:\Users\zhong\Desktop\slay-the-spire-ai\checkpoints\policy.pt,20000000,1,359,28.8143,0,90,22,2,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0

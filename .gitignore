@@ -3,10 +3,20 @@ __pycache__/
 .ipynb_checkpoints/
 external/
 runtime/
-data/
-checkpoints/
+**/data/*
+!**/data/.gitkeep
+**/checkpoints/*
+!**/checkpoints/.gitkeep
 logs/
 artifacts/
+**/reports/*
+!**/reports/.gitkeep
+/FIRST_RUN_ZH.md
+*.jar
+*.class
+*.pt
+*.pth
+*.npz
 *.py[cod]
 .env
 .env.*
@@ -15,4 +25,3 @@ artifacts/
 .ssh/
 *.pem
 *.key
-!checkpoints/.gitkeep
